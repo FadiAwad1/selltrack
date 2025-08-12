@@ -1,0 +1,53 @@
+/* أزرار SellTrack - تصميم عصري بألوان مخصصة */
+
+.btn-selltrack-primary {
+  background-color: #2EC4B6;
+  color: #ffffff;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn-selltrack-primary:hover {
+  background-color: #26a99f;
+  color: #ffffff;
+}
+
+.btn-selltrack-danger {
+  background-color: #E71D36;
+  color: #ffffff;
+  border: none;
+}
+
+.btn-selltrack-danger:hover {
+  background-color: #c4122c;
+  color: #ffffff;
+}
+
+.btn-selltrack-warning {
+  background-color: #FF9F1C;
+  color: #ffffff;
+  border: none;
+}
+
+.btn-selltrack-warning:hover {
+  background-color: #e08912;
+  color: #ffffff;
+}
+
+.btn-selltrack-dark {
+  background-color: #011627;
+  color: #ffffff;
+  border: none;
+}
+
+.btn-selltrack-dark:hover {
+  background-color: #000d17;
+  color: #ffffff;
+}
+
+/* تحسين المظهر العام للأزرار */
+.btn {
+  font-weight: bold;
+  border-radius: 12px;
+  padding: 12px 20px;
+}
